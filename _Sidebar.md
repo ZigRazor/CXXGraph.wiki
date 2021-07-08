@@ -5,4 +5,5 @@
 ## Pages
 
 ### [Home](https://github.com/ZigRazor/CXXGraph/wiki/Home)
-### [Algorithm Explanation](https://github.com/ZigRazor/CXXGraph/wiki/Algorithm-Explanation)
+### [Algorithms Explanation](https://github.com/ZigRazor/CXXGraph/wiki/Algorithm-Explanation)
+### [Partition Algorithms](https://github.com/ZigRazor/CXXGraph/wiki/Partition-Algorithms)
