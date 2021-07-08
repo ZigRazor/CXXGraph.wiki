@@ -16,8 +16,9 @@
 ## Introduction
 **CXXGraph** is a small library, header only, that manages the Graph and it's algorithm in **C++**
 
-## [Algorithm Explanation](https://github.com/ZigRazor/CXXGraph/wiki/Algorithm-Explanation)
+## [Algorithms Explanation](https://github.com/ZigRazor/CXXGraph/wiki/Algorithms-Explanation)
 
+## [Partition Algorithms](https://github.com/ZigRazor/CXXGraph/wiki/Partition-Algorithms)
 
 ## Classes Explanation
 
